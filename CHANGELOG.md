@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 2.2.5 - 2026-12-01
+### Changed
+- updated lucide-static to v1.16.0
+
 ## 2.2.4 - 2026-09-10
 ### Changed
 - updated lucide-static to v1.16.0
